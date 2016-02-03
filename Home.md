@@ -20,3 +20,13 @@ La idea es actualizar nuestro código con lo que otros han subido al servidor
 > git fetch
 
 > git merge origin
+
+## Subir cambios
+
+Subimos al servidor lo que hacemos en nuestro ordenador.
+
+> git add .
+
+> git commit -m "Un comentario que explique lo hecho"
+
+> git push origin master
