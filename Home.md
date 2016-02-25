@@ -33,4 +33,13 @@ Subimos al servidor lo que hacemos en nuestro ordenador.
 
 ## Añadir un repositorio remoto
 
-> git remote add http://github.com/**USUARIO_GIT**/**REPOSITORIO**
+De utilidad (entre otros) cuando 
+* tengas código en tu equipo que no has clonado del repositorio "oficial" de tu grupo o 
+* quieras comparar vuestro trabajo con los ejemplos del profesor.
+
+> git remote add repoProfe https://github.com/USUARIO_GIT/NOMBRE_REPOSITORIO.git
+
+Donde:
+
+* **repoProfe** puede ser cualquier nombre que te ayude a identificar el repositorio u **origin** si se trata del repositorio de tu grupo de trabajo
+* debes cambiar **https://github.com/USUARIO_GIT/NOMBRE_REPOSITORIO.git** por la url del repositorio que quieras referenciar
