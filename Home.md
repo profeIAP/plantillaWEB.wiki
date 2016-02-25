@@ -30,3 +30,7 @@ Subimos al servidor lo que hacemos en nuestro ordenador.
 > git commit -m "Un comentario que explique lo hecho"
 
 > git push origin master
+
+## Añadir un repositorio remoto
+
+> git remote add http://github.com/**USUARIO_GIT**/**REPOSITORIO**
