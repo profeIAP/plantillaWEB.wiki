@@ -43,3 +43,11 @@ Donde:
 
 * **repoProfe** puede ser cualquier nombre que te ayude a identificar el repositorio u **origin** si se trata del repositorio de tu grupo de trabajo
 * debes cambiar **https://github.com/USUARIO_GIT/NOMBRE_REPOSITORIO.git** por la url del repositorio que quieras referenciar
+
+## Comparar código local contra un repositorio
+
+Imagina que quieres saber qué diferencias hay entre lo que está en tu equipo y algún repositorio (el de tu grupo de trabajo y/o el del profesor)
+
+> git diff master origin/master
+
+Compara tu rama master (local) contra la rama master del repositorio de tu grupo de trabajo.
